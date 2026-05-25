@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AuraMik</title>
+  </head>
+
+  <body style="background:black;color:white;font-family:sans-serif;padding:20px;">
+
+  <h1 style="color:cyan;">AuraMik 🚀</h1>
+
+  <button id="promptBtn">Generate Prompt</button>
+  <p id="promptText"></p>
+
+  <br><br>
+
+  <button id="memeBtn">Show Meme</button>
+  <p id="memeText"></p>
+
+  <br><br>
+
+  <input id="username" placeholder="Enter username">
+  <button id="auraBtn">Check Aura</button>
+
+  <div id="auraText"></div>
+
+  <script>
+  const prompts = [
+    "Sigma mindset 🗿",
+      "Main character 🎬",
+        "Built different 💯"
+        ]
+
+        const memes = [
+          "Drake Meme 😂",
+            "POV Meme 👀",
+              "NPC Energy 🤖"
+              ]
+
+              const vibes = [
+                "Elite Aura 🔥",
+                  "God Level 👑",
+                    "Cool Vibes 😎"
+                    ]
+
+                    document
+                    .getElementById("promptBtn")
+                    .addEventListener("click", function () {
+
+                      const random =
+                          prompts[Math.floor(Math.random()*prompts.length)]
+
+                            document.getElementById("promptText").innerText =
+                                random
+                                })
+
+                                document
+                                .getElementById("memeBtn")
+                                .addEventListener("click", function () {
+
+                                  const random =
+                                      memes[Math.floor(Math.random()*memes.length)]
+
+                                        document.getElementById("memeText").innerText =
+                                            random
+                                            })
+
+                                            document
+                                            .getElementById("auraBtn")
+                                            .addEventListener("click", function () {
+
+                                              const username =
+                                                  document.getElementById("username").value
+
+                                                    const vibe =
+                                                        vibes[Math.floor(Math.random()*vibes.length)]
+
+                                                          document.getElementById("auraText").innerHTML =
+                                                              "<h2>@" + username + "</h2><h1>" +
+                                                                  vibe +
+                                                                      "</h1>"
+                                                                      })
+                                                                      </script>
+
+                                                                      </body>
+                                                                      </html>
